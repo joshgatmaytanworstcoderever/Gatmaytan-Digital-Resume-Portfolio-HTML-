@@ -1,0 +1,29 @@
+/* General Styling */
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+ 
+/* Navigation */
+nav {
+    font-family: 'Times New Roman', Times, serif;
+}
+ 
+/* Main Sections */
+section {
+    font-family: 'Times New Roman', Times, serif;
+}
+ 
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Times New Roman', Times, serif;
+}
+ 
+/* Images */
+img {
+    justify-content: right;
+}
+ 
+/* Links */
+a {
+    font-family: 'Times New Roman', Times, serif;
+}
