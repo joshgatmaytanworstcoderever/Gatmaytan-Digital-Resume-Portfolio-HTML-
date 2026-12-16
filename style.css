@@ -1,0 +1,46 @@
+/* General Styling */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aquamarine;
+}
+ 
+/* Navigation */
+nav {
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+nav a {
+    display: flex;
+    margin: auto;
+}
+
+/* Main Sections */
+section {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 200px;
+    background-color: aquamarine;
+}
+ 
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Images - no edits for now
+img {
+    justify-content: right;
+}*/
+
+/* Links */
+a {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+}
