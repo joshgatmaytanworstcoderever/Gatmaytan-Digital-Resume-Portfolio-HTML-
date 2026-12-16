@@ -11,6 +11,8 @@ nav {
 /* Main Sections */
 section {
     font-family: 'Times New Roman', Times, serif;
+    margin-left: auto;
+    margin-right: auto;
 }
  
 /* Headings */
