@@ -1,12 +1,12 @@
 /* General Styling */
 body {
     font-family: 'Times New Roman', Times, serif;
-    background-color: green;
 }
  
 /* Navigation */
 nav {
     font-family: 'Times New Roman', Times, serif;
+    text-align: center;
 }
  
 /* Main Sections */
