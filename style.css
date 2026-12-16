@@ -35,3 +35,13 @@ img {
 a {
     font-family: 'Times New Roman', Times, serif;
 }
+
+footer {
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+}
+
+footer p {
+    justify-content: center;
+}
