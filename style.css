@@ -1,6 +1,7 @@
 /* General Styling */
 body {
     font-family: 'Times New Roman', Times, serif;
+    justify-content: right;
 }
  
 /* Navigation */
