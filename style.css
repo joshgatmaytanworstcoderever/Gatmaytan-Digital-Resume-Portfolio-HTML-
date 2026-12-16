@@ -10,10 +10,6 @@ nav {
     justify-content: center;
 }
 
-nav a {
-    justify-content: space-between;
-}
- 
 /* Main Sections */
 section {
     font-family: 'Times New Roman', Times, serif;
@@ -23,12 +19,12 @@ section {
 h1, h2, h3 {
     font-family: 'Times New Roman', Times, serif;
 }
- 
+
 /* Images */
 img {
     /*no changes for now*/
 }
- 
+
 /* Links */
 a {
     font-family: 'Times New Roman', Times, serif;
