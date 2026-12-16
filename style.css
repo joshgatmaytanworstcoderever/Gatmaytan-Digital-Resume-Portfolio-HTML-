@@ -1,25 +1,22 @@
 /* General Styling */
 body {
     font-family: 'Times New Roman', Times, serif;
-    margin: auto;
+    background-color: green;
 }
  
 /* Navigation */
 nav {
     font-family: 'Times New Roman', Times, serif;
-    margin: auto;
 }
  
 /* Main Sections */
 section {
     font-family: 'Times New Roman', Times, serif;
-    margin: auto;
 }
  
 /* Headings */
 h1, h2, h3 {
     font-family: 'Times New Roman', Times, serif;
-    margin: auto;
 }
  
 /* Images */
@@ -30,5 +27,4 @@ img {
 /* Links */
 a {
     font-family: 'Times New Roman', Times, serif;
-    margin: auto;
 }
